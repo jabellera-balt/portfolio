@@ -1,0 +1,150 @@
+/* GENERAL PAGE STYLE */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #5c8eda;
+  margin: 0;
+  padding: 20px;
+  color: #1a1a1a;
+}
+
+/* NAVIGATION */
+h2 a {
+  text-decoration: none;
+  color: #fdd835;
+  margin: 0 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+h2 a:hover {
+  color: #ffffff;
+}
+
+/* TABLE LAYOUT */
+table {
+  width: 100%;
+  border-spacing: 20px;
+}
+
+td {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  vertical-align: top;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* PROFILE IMAGE */
+img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #002147;
+}
+
+/* JOB TITLE */
+#jobTitle {
+  color: #555;
+  font-style: italic;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+/* SKILLS SECTION */
+#skillsSection {
+  background-color: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#skillsSection dl {
+  padding-left: 20px;
+}
+
+/* MESSAGE FORM */
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#contactForm input[type="submit"] {
+  background-color: #002147;
+  color: #fdd835;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#contactForm input[type="submit"]:hover {
+  background-color: #001530;
+  color: #ffffff;
+}
+
+/* FOOTER */
+#dateDisplay {
+  text-align: center;
+  margin-top: 40px;
+  font-weight: bold;
+  color: #002147;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 15px;
+  background-color: #002147;
+  color: #fdd835;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #001530;
+  color: #ffffff;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #111;
+  color: #fdd835;
+}
+
+.dark-mode td {
+  background-color: #222;
+  color: #fdd835;
+  border-color: #444;
+}
+
+.dark-mode button {
+  background-color: #333;
+  color: #fdd835;
+}
+
+.dark-mode button:hover {
+  background-color: #555;
+}
+
+.dark-mode a {
+  color: #fdd835;
+}
+
+.dark-mode #skillsSection {
+  background-color: #1e3a5f;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #333;
+  color: #fdd835;
+  border-color: #555;
+}
